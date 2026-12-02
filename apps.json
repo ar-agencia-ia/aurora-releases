@@ -12,6 +12,14 @@
       "iconURL": "https://ar-agencia-ia.github.io/aurora-releases/icon.png",
       "versions": [
         {
+          "version": "0.61.6",
+          "buildVersion": "483824",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/ar-agencia-ia/aurora-releases/releases/download/v0.61.6/aurora.ipa",
+          "size": 94387156,
+          "localizedDescription": "## [0.61.6] - 2026-12-02\n\n### Changed\n\n- Fábrica: sai a VPS. Os crons de script (espelho, portoes, fila --entrada, vigia, disparar de todas as rotinas, fechar e cota) passam a rodar no agendador_local.py, na máquina do gestor, pela tarefa fabrica-aurora-disparo-qa a cada 5 minutos; os avisos vão ao Telegram pela Bot API e o estado só é gravado depois da entrega."
+        },
+        {
           "version": "0.61.5",
           "buildVersion": "473718",
           "date": "2026-11-25",
